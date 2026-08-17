@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulario</title>
+
+</head>
+    <body>
+
+       <div>
+        
+            <form action="index.html" method="post">
+            <h1>Cadastro de Usuário</h1>
+                <fieldset>
+                <legend>1. Informações Pessoais</legend>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" required>
+                <label for="senha">Confirmar Senha:</label>
+                <input type="password" id="confirmar_senha" name="confirmar_senha" required>
+                
+
+                <label for="idade">Idade:</label>
+                <input type="radio" id="acima17" name="idade" value="18">
+                <label for="acima17">Acima de 17 anos</label>
+                <input type="radio" id="abaixo17" name="idade" value="17">
+                <label for="abaixo17">Abaixo ou igual a 17 anos</label>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Perfil</legend>
+                <label for ="descrição">Descrição:</label>
+                <textarea id="textdescricao" name="textdescricao" rows="4" cols="30"></textarea>
+
+                <label for="trabalho">Perfil Profissional:</label>
+                <select id="escolhertrabalho" name="trabalho">
+                    <option value="Front-end Developer">Front-end Developer</option>
+                    <option value="Backend Developer">Backend Developer</option>
+                    <option value="Designer">Designer</option>
+                </select>
+
+                <br>
+                <label for="interesses">Interesses:</label>
+                <input type="checkbox" id="interesseFront" name="interesseFront" value="Front-end">
+                <label for="interesseFront">Front-end</label>
+
+                <input type="checkbox" id="interesseDesign" name="interesseDesign" value="Design">
+                <label for="interesseDesign">Design</label>      
+
+                <input type="checkbox" id="interesseBackend" name="interesseBackend" value="Backend">
+                <label for="interesseBackend">Backend</label>
+
+
+            </fieldset>
+
+            <br>
+            <button type="submit">Enviar Cadastro</button>
+        </form>
+
+       </div>
+
+    </body>
+
+
+
+
+</html>
